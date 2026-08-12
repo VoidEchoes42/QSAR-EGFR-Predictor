@@ -1,0 +1,25 @@
+name: ngs2struct
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  # Genomics Module
+  - fastqc
+  - trimmomatic
+  - bwa
+  - samtools
+  - bcftools
+  # Structural Bioinformatics Module
+  - gromacs
+  - autodock-vina
+  - pymol-open-source
+  # Python Libraries
+  - biopython
+  - rdkit
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyter

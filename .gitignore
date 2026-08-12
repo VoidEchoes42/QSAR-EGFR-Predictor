@@ -1,0 +1,18 @@
+# Environments
+.venv/
+.env
+env/
+
+# Compiled MATLAB / Data files
+*.mat
+features.csv
+egfr_dataset.csv
+temp_*.csv
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Binaries / External tools
+bin/gnina
+bin/
